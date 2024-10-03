@@ -1,1 +1,1 @@
-Welcome to the fuzzungus wiki!
+The documentation of the Fuzzungus Wiki is available at [our ReadTheDoc page](https://fuzzungus.readthedocs.io/en/latest/).
